@@ -1,0 +1,20 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://cwja0eq2d3qxj"]
+
+[ext_resource type="Texture2D" uid="uid://d4f8ru473tgci" path="res://InventorySystem/Items/InventoryIcons/mtf_rifle.png" id="1_3nv6d"]
+[ext_resource type="Script" path="res://InventorySystem/Items/Item.cs" id="2_u64iv"]
+
+[resource]
+script = ExtResource("2_u64iv")
+InternalId = 12
+InternalName = "mtfrifle"
+Name = "MTF Rifle"
+Texture = ExtResource("1_3nv6d")
+PickablePath = "res://InventorySystem/Items/PickablePrefabs/mtfrifle.tscn"
+PickupSoundPath = "res://Sounds/Interact/PickItem1.ogg"
+FirstPersonPrefabPath = "res://InventorySystem/Items/InHandPrefabs/mtfrifle.tscn"
+OneTimeUse = false
+Rough = PackedStringArray()
+Coarse = PackedStringArray("res://InventorySystem/Items/com16.tres")
+OneToOne = PackedStringArray("res://InventorySystem/Items/mtfrifle.tres")
+Fine = PackedStringArray("res://InventorySystem/Items/mtfrifle.tres")
+VeryFine = PackedStringArray("res://InventorySystem/Items/tranquilizer.tres")

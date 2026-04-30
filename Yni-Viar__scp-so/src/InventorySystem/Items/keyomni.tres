@@ -1,0 +1,20 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://yxtk2lmjd6x3"]
+
+[ext_resource type="Texture2D" uid="uid://yauqngbpi7cw" path="res://InventorySystem/Items/InventoryIcons/KeycardOmni.png" id="1_pprsd"]
+[ext_resource type="Script" path="res://InventorySystem/Items/Item.cs" id="2_ny8gy"]
+
+[resource]
+script = ExtResource("2_ny8gy")
+InternalId = 5
+InternalName = "keyomni"
+Name = "Keycard Omni"
+Texture = ExtResource("1_pprsd")
+PickablePath = "res://InventorySystem/Items/PickablePrefabs/keyomni.tscn"
+PickupSoundPath = "res://Sounds/Interact/PickItem1.ogg"
+FirstPersonPrefabPath = "res://InventorySystem/Items/InHandPrefabs/keyomni.tscn"
+OneTimeUse = false
+Rough = PackedStringArray("res://InventorySystem/Items/key1.tres", "res://InventorySystem/Items/key2.tres", "res://InventorySystem/Items/key3.tres")
+Coarse = PackedStringArray("res://InventorySystem/Items/key4.tres", "res://InventorySystem/Items/key5.tres")
+OneToOne = PackedStringArray("res://InventorySystem/Items/keyomni.tres", "res://InventorySystem/Items/pda.tres")
+Fine = PackedStringArray("res://InventorySystem/Items/pda.tres")
+VeryFine = PackedStringArray("res://InventorySystem/Items/scp2306.tres", "res://InventorySystem/Items/pda.tres", "res://InventorySystem/Items/keyomni.tres")

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://c8qvrpfwg367g"]
+
+[ext_resource type="Texture2D" uid="uid://cf5yujslwgfes" path="res://InventorySystem/Items/InventoryIcons/Keycard2.png" id="1_omwkj"]
+[ext_resource type="Script" path="res://InventorySystem/Items/Item.cs" id="2_ishtn"]
+
+[resource]
+script = ExtResource("2_ishtn")
+InternalId = 1
+InternalName = "key2"
+Name = "Keycard level 2"
+Texture = ExtResource("1_omwkj")
+PickablePath = "res://InventorySystem/Items/PickablePrefabs/key2.tscn"
+PickupSoundPath = "res://Sounds/Interact/PickItem1.ogg"
+FirstPersonPrefabPath = "res://InventorySystem/Items/InHandPrefabs/key2.tscn"
+OneTimeUse = false
+Rough = PackedStringArray()
+Coarse = PackedStringArray("res://InventorySystem/Items/key1.tres")
+OneToOne = PackedStringArray("res://InventorySystem/Items/key2.tres")
+Fine = PackedStringArray("res://InventorySystem/Items/key3.tres", "res://InventorySystem/Items/key3.tres", "res://InventorySystem/Items/key2.tres")
+VeryFine = PackedStringArray("res://InventorySystem/Items/key3.tres", "res://InventorySystem/Items/key3.tres", "res://InventorySystem/Items/key3.tres", "res://InventorySystem/Items/key3.tres", "res://InventorySystem/Items/key2.tres", "res://InventorySystem/Items/key2.tres", "res://InventorySystem/Items/key2.tres", "res://InventorySystem/Items/key4.tres")

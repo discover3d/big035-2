@@ -1,0 +1,20 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://itlfhdutbowo"]
+
+[ext_resource type="Texture2D" uid="uid://ra42t3ilj0hi" path="res://InventorySystem/Items/InventoryIcons/PDA.png" id="2_2rvge"]
+[ext_resource type="Script" path="res://InventorySystem/Items/Item.cs" id="2_8tk5c"]
+
+[resource]
+script = ExtResource("2_8tk5c")
+InternalId = 7
+InternalName = "pda"
+Name = "PDA"
+Texture = ExtResource("2_2rvge")
+PickablePath = "res://InventorySystem/Items/PickablePrefabs/pda.tscn"
+PickupSoundPath = "res://Sounds/Interact/PickItem2.ogg"
+FirstPersonPrefabPath = "res://InventorySystem/Items/InHandPrefabs/pda.tscn"
+OneTimeUse = false
+Rough = PackedStringArray()
+Coarse = PackedStringArray("res://InventorySystem/Items/scp079computer.tres")
+OneToOne = PackedStringArray("res://InventorySystem/Items/pda.tres")
+Fine = PackedStringArray("res://InventorySystem/Items/scp2306.tres")
+VeryFine = PackedStringArray("res://InventorySystem/Items/keyomni.tres", "res://InventorySystem/Items/key5.tres", "res://InventorySystem/Items/key4.tres", "res://InventorySystem/Items/key4.tres", "res://InventorySystem/Items/key4.tres", "res://InventorySystem/Items/pda.tres")

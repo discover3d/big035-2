@@ -1,0 +1,20 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://dod32q1ljd0nv"]
+
+[ext_resource type="Script" path="res://InventorySystem/Items/Item.cs" id="1_7ctnl"]
+[ext_resource type="Texture2D" uid="uid://ct3r0x31yhfba" path="res://InventorySystem/Items/InventoryIcons/tranquilizer.png" id="1_gxy7i"]
+
+[resource]
+script = ExtResource("1_7ctnl")
+InternalId = 13
+InternalName = "tranquilizer"
+Name = "Tranquilizer Pistol"
+Texture = ExtResource("1_gxy7i")
+PickablePath = "res://InventorySystem/Items/PickablePrefabs/tranquilizer.tscn"
+PickupSoundPath = "res://Sounds/Interact/PickItem2.ogg"
+FirstPersonPrefabPath = "res://InventorySystem/Items/InHandPrefabs/tranquilizer.tscn"
+OneTimeUse = false
+Rough = PackedStringArray()
+Coarse = PackedStringArray("res://InventorySystem/Items/com16.tres", "res://InventorySystem/Items/mtfrifle.tres")
+OneToOne = PackedStringArray("res://InventorySystem/Items/tranquilizer.tres")
+Fine = PackedStringArray("res://InventorySystem/Items/tranquilizer.tres")
+VeryFine = PackedStringArray()

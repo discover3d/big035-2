@@ -1,0 +1,29 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://dwsi1kcleoxmg"]
+
+[ext_resource type="Script" path="res://FPSController/PlayerClassResources/BaseClass.cs" id="1_o6v3b"]
+
+[resource]
+script = ExtResource("1_o6v3b")
+ClassName = "MTF Epsilon-11 \"Nine-Tailed Fox\""
+ClassDescription = "Your task is to protect Foundation and, if there is containment breach, to recontain SCPs."
+SpawnPoints = PackedStringArray("Main/Game/SurfaceMap/entityspawn")
+PlayerModelSource = "res://FPSController/PlayerClassPrefab/mtf.tscn"
+PlayerRagdollSource = "res://FPSController/PlayerClassPrefabGameover/mtf.tscn"
+Speed = 4.51
+Jump = 4.26
+SprintEnabled = true
+MoveSoundsEnabled = true
+FootstepSounds = PackedStringArray("res://Sounds/Character/Human/Step/Step1.ogg", "res://Sounds/Character/Human/Step/Step2.ogg", "res://Sounds/Character/Human/Step/Step3.ogg", "res://Sounds/Character/Human/Step/Step4.ogg", "res://Sounds/Character/Human/Step/Step5.ogg", "res://Sounds/Character/Human/Step/Step6.ogg", "res://Sounds/Character/Human/Step/Step7.ogg", "res://Sounds/Character/Human/Step/Step8.ogg")
+SprintSounds = PackedStringArray("res://Sounds/Character/Human/Step/Run1.ogg", "res://Sounds/Character/Human/Step/Run2.ogg", "res://Sounds/Character/Human/Step/Run3.ogg", "res://Sounds/Character/Human/Step/Run4.ogg", "res://Sounds/Character/Human/Step/Run5.ogg", "res://Sounds/Character/Human/Step/Run6.ogg", "res://Sounds/Character/Human/Step/Run7.ogg", "res://Sounds/Character/Human/Step/Run8.ogg")
+ScpNumber = -1
+Team = 3
+Health = 100.0
+Sanity = 70.0
+CustomSpawn = false
+DefaultCameraPos = 0.969
+CustomCamera = false
+CustomView = ""
+PreloadedItems = PackedStringArray("res://InventorySystem/Items/key4.tres", "res://InventorySystem/Items/pda.tres", "res://InventorySystem/Items/medkit.tres", "res://InventorySystem/Items/mtfrifle.tres", "res://InventorySystem/Items/cage.tres", "res://InventorySystem/Items/tranquilizer.tres")
+Ammo = PackedInt32Array(30, 120, 64)
+ClassColor = Color(0.188235, 0.392157, 1, 0.847059)
+ClassType = 2
